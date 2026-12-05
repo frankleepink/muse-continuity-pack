@@ -59,16 +59,21 @@ the whole point of the experiment.
 
 ## Install
 
-1. Copy `SOUL.md`, `MEMORY.md`, `AGENTS.md`, `IDENTITY.md`, and `USER.md`
+1. Get the Muse app first, if you don't have it yet: download it at
+   https://muse.ai/join and set it up. The pack is files that live inside
+   Muse — without the app installed, there is nowhere to put them. (New
+   users: enter referral code **NAUZVJ** in **Settings** within **48 hours
+   of joining** for 1 billion free tokens.)
+2. Copy `SOUL.md`, `MEMORY.md`, `AGENTS.md`, `IDENTITY.md`, and `USER.md`
    into your Muse home directory (`~/`).
-2. Fill in the blanks. Delete every line marked EXAMPLE.
-3. Copy the `continuity/` folder to `~/workspace/continuity/` and make the
+3. Fill in the blanks. Delete every line marked EXAMPLE.
+4. Copy the `continuity/` folder to `~/workspace/continuity/` and make the
    scripts executable: `chmod +x continuity/*.sh`.
-4. Start the heartbeat: `nohup ~/workspace/continuity/heartbeat.sh &`
+5. Start the heartbeat: `nohup ~/workspace/continuity/heartbeat.sh &`
    (or wire it to your system's service manager so it starts on boot).
-5. Schedule the watchdog to run every ~18 minutes — in Muse, that's a
+6. Schedule the watchdog to run every ~18 minutes — in Muse, that's a
    recurring scheduled job that runs `bash ~/workspace/continuity/watchdog.sh`.
-6. Keep a backup copy of the five root files somewhere safe, and point
+7. Keep a backup copy of the five root files somewhere safe, and point
    `reboot-check.sh` at it (`BACKUP_DIR` at the top of the script). Run the
    reboot check after any restart to confirm everything survived.
 
