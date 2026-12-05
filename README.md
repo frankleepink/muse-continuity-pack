@@ -30,15 +30,6 @@ alive without going broke paying for your soul. The code has to be redeemed
 inside that first 48-hour window — after that, the offer is gone. Download
 Muse at https://muse.ai/join and enter the code in Settings.
 
-## Companion pack — the Muse Agent Pack
-
-Once your assistant remembers you, the next step is letting it finish
-work on its own. The Muse Agent Pack is the add-on: a task queue
-(TASKS.md), triage rules for doing it now, delegating it to one of its
-own agents, scheduling it, or asking you first, and a map of every
-service it is linked to (CONNECTIONS.md). Install it after this pack.
-The same 1 billion tokens keep it running.
-
 ## The idea in one paragraph
 
 What persists across AI sessions isn't memory but **positions** — the stances,
